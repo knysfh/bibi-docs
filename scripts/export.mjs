@@ -11,7 +11,9 @@ const release = process.env.BIBI_DOCS_RELEASE_FILE
   ? JSON.parse(await readFile(process.env.BIBI_DOCS_RELEASE_FILE, 'utf8'))
   : await readJson('release.json')
 const navigation = await readJson('navigation.json')
-const base = process.env.BIBI_DOCS_ARCHIVE === '1' ? `/${release.version}/` : '/'
+const siteBase = process.env.BIBI_DOCS_BASE ?? '/'
+if (!/^\/(?:[a-zA-Z0-9_-]+\/)*$/.test(siteBase)) throw new Error('Invalid documentation base path')
+const base = process.env.BIBI_DOCS_ARCHIVE === '1' ? `${siteBase}${release.version}/` : siteBase
 const index = ['# Bibi Chat', '', `> 中文使用手册，版本 ${release.version}。`]
 const full = [`# Bibi Chat 使用文档 · ${release.version}`]
 const hash = createHash('sha256')

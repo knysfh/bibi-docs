@@ -10,7 +10,9 @@ const release = process.env.BIBI_DOCS_RELEASE_FILE
 const versions: string[] = release.versions ?? defaultVersions
 
 const archive = process.env.BIBI_DOCS_ARCHIVE === '1'
-const base = archive ? `/${release.version}/` : '/'
+const siteBase = process.env.BIBI_DOCS_BASE ?? '/'
+if (!/^\/(?:[a-zA-Z0-9_-]+\/)*$/.test(siteBase)) throw new Error('Invalid documentation base path')
+const base = archive ? `${siteBase}${release.version}/` : siteBase
 
 export default defineConfig({
   lang: 'zh-CN',

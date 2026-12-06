@@ -19,6 +19,8 @@ npm run preview
 
 发布目录为 `.vitepress/dist/`。根路径为当前版本，`/<version>/` 保存本次版本的独立静态站点。站点无需 Bibi Chat API 或外部搜索服务。维护者也可单独使用固定版本目录。
 
+部署到已有站点的子路径时，例如 `/docs/`，通过 `BIBI_DOCS_BASE=/docs/ npm run build` 构建，并将静态目录映射到相同路径。独立域名部署使用默认根路径。
+
 ## 内容维护与版本发布
 
 1. 在对应目录维护 Markdown，并同步 navigation.json 的目录配置。
