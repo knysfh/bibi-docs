@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Bibi Chat"><title>Bibi Chat</title><g transform="translate(256 256) scale(0.97834395) translate(-687 -383.5)">
+
+
+<defs>
+  <linearGradient id="upper" gradientUnits="userSpaceOnUse" x1="0" y1="340" x2="0" y2="480">
+    <stop offset="0" stop-color="#24c9cd"/>
+    <stop offset=".15" stop-color="#24c7ca"/>
+    <stop offset=".22" stop-color="#26b8c0"/>
+    <stop offset=".36" stop-color="#29a3ac"/>
+    <stop offset=".5" stop-color="#2b8b97"/>
+    <stop offset=".7" stop-color="#2e707d"/>
+    <stop offset=".83" stop-color="#315966"/>
+    <stop offset="1" stop-color="#334454"/>
+  </linearGradient>
+  <linearGradient id="right" gradientUnits="userSpaceOnUse" x1="580" y1="250" x2="850" y2="375">
+    <stop offset="0" stop-color="#334353"/>
+    <stop offset=".2" stop-color="#304858"/>
+    <stop offset=".43" stop-color="#22627b"/>
+    <stop offset=".7" stop-color="#0a88a9"/>
+    <stop offset=".88" stop-color="#0393b6"/>
+    <stop offset="1" stop-color="#0393b6"/>
+  </linearGradient>
+  <radialGradient id="lower" gradientUnits="userSpaceOnUse" cx="775" cy="402" r="180">
+    <stop offset="0" stop-color="#334454"/>
+    <stop offset=".20" stop-color="#324354"/>
+    <stop offset=".45" stop-color="#20415e"/>
+    <stop offset=".65" stop-color="#0b3a64"/>
+    <stop offset=".86" stop-color="#073866"/>
+    <stop offset="1" stop-color="#073866"/>
+  </radialGradient>
+</defs>
+<path fill="url(#upper)" d="
+M 638.5,158.5
+C 655,157.6 718,157.5 731,158.7
+C 750,159.1 763.8,168.6 774.6,185.6
+L 817.9,257.7
+C 828,273.7 833.3,288.7 825.8,308.3
+L 758,280.4
+L 723.1,221.9
+L 653,221.9
+L 612.8,289.8
+L 647.8,420.5
+L 674.1,444.6
+L 621.4,486.2
+C 606.2,476.1 594.1,460.5 588.4,443
+C 586.4,437.9 585,432.2 583.3,426.2
+L 550.1,308.6
+C 544.8,290.6 545.6,275.1 553.2,261.3
+L 600.6,182.5
+C 609.8,167.4 624.2,159.5 638.5,158.5 Z"/>
+<path fill="url(#right)" d="
+M 629.8,293.2
+L 647,354.9
+L 685.6,338.6
+Q 689.6,336.4 693.2,338.2
+L 817.6,392.7
+C 825.2,395.6 830,400.8 834.5,408.8
+L 855.8,443.9
+L 795.4,538.5
+L 753.7,507.2
+L 701.7,548.8
+L 767.3,600.8
+C 786.2,615.4 811.4,612.6 828.6,598.3
+C 836,592.1 841.4,585.3 846.3,577.7
+L 914.4,471.4
+C 923.4,456.7 925.5,439.9 917.2,422.2
+L 883.4,363.1
+C 876.9,351.1 865.8,344.1 852.3,338.1
+L 711.9,276.7
+C 693.6,268.6 679.7,270.6 664.5,277.2
+Z"/>
+<path fill="url(#lower)" d="
+M 539.7,332
+L 557.1,394.4
+C 547.4,398.7 542.9,404.3 538,412.3
+L 520.4,444.5
+L 579.9,538.7
+L 720.8,429.7
+C 725,426.2 727.6,422.5 729.3,417.8
+L 739.6,377.5
+L 799.3,404
+L 786.2,446.7
+C 782.6,459.1 778,466.2 766.3,475.9
+L 611.7,597.1
+C 591.4,613.5 566.2,613.9 547.9,603.3
+C 540.8,599.2 535.4,593.6 530.7,587
+L 462.1,474.5
+C 450.4,456.5 449.1,435.5 457.5,419.5
+L 489.6,366.4
+C 501.1,347.6 515.3,339.8 539.7,332 Z"/>
+</g></svg>

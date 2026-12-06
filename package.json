@@ -1,0 +1,14 @@
+{
+  "name": "bibi-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/export.mjs && vitepress dev",
+    "build": "node scripts/build.mjs",
+    "preview": "vitepress preview",
+    "test": "node --test scripts/docs.test.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4"
+  }
+}

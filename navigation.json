@@ -1,0 +1,159 @@
+[
+  {
+    "text": "使用指南",
+    "items": [
+      {
+        "text": "快速开始",
+        "link": "/guide/quickstart"
+      },
+      {
+        "text": "模型与会话",
+        "link": "/guide/chat"
+      },
+      {
+        "text": "消息操作与历史记录",
+        "link": "/guide/messages"
+      },
+      {
+        "text": "项目与项目指令",
+        "link": "/guide/projects"
+      },
+      {
+        "text": "提示词库与快捷命令",
+        "link": "/guide/prompts"
+      },
+      {
+        "text": "个人设置与默认能力",
+        "link": "/guide/settings"
+      },
+      {
+        "text": "聊天语音输入与朗读",
+        "link": "/guide/voice"
+      },
+      {
+        "text": "跨会话记忆",
+        "link": "/guide/memory"
+      }
+    ]
+  },
+  {
+    "text": "知识与文件",
+    "items": [
+      {
+        "text": "知识的三个使用范围",
+        "link": "/knowledge/overview"
+      },
+      {
+        "text": "上传与管理文件",
+        "link": "/knowledge/files"
+      },
+      {
+        "text": "资料检索、来源与解析文本",
+        "link": "/knowledge/retrieval"
+      },
+      {
+        "text": "联网检索与网页来源",
+        "link": "/knowledge/web"
+      },
+      {
+        "text": "文件预览与交付成果",
+        "link": "/knowledge/previews"
+      },
+      {
+        "text": "智能体知识与固定参考文本",
+        "link": "/knowledge/agent-knowledge"
+      }
+    ]
+  },
+  {
+    "text": "智能体",
+    "items": [
+      {
+        "text": "创建与测试智能体",
+        "link": "/agents/create"
+      },
+      {
+        "text": "工具、参数与进阶设置",
+        "link": "/agents/tools"
+      },
+      {
+        "text": "Skills 技能",
+        "link": "/agents/skills"
+      },
+      {
+        "text": "MCP 连接与工具",
+        "link": "/agents/mcp"
+      },
+      {
+        "text": "协作团队、交接与链",
+        "link": "/agents/collaboration"
+      },
+      {
+        "text": "版本、发布与分享",
+        "link": "/agents/publish"
+      },
+      {
+        "text": "定时任务与通知",
+        "link": "/agents/schedules"
+      }
+    ]
+  },
+  {
+    "text": "应用与集成",
+    "items": [
+      {
+        "text": "会议语音与会议纪要",
+        "link": "/integrations/meetings"
+      },
+      {
+        "text": "代码执行与交互内容",
+        "link": "/integrations/code"
+      },
+      {
+        "text": "图片生成",
+        "link": "/integrations/images"
+      },
+      {
+        "text": "网页助手、浏览器扩展与 JS SDK",
+        "link": "/integrations/page-assistant"
+      },
+      {
+        "text": "智能体执行与管理 API",
+        "link": "/integrations/api"
+      },
+      {
+        "text": "供 AI 阅读的文档",
+        "link": "/integrations/ai"
+      }
+    ]
+  },
+  {
+    "text": "管理员手册",
+    "items": [
+      {
+        "text": "管理角色与授权关系",
+        "link": "/admin/overview"
+      },
+      {
+        "text": "企业、部门与成员",
+        "link": "/admin/tenants"
+      },
+      {
+        "text": "模型分配与功能授权",
+        "link": "/admin/models"
+      },
+      {
+        "text": "运行配置与业务连接",
+        "link": "/admin/runtime"
+      },
+      {
+        "text": "资源权限与协作授权",
+        "link": "/admin/permissions"
+      },
+      {
+        "text": "用量、预算与账单",
+        "link": "/admin/usage"
+      }
+    ]
+  }
+]

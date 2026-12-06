@@ -1,0 +1,8 @@
+node_modules/
+.vitepress/cache/
+.vitepress/dist/
+public/markdown/
+public/llms.txt
+public/llms-full.txt
+public/release.json
+.playwright-cli/
