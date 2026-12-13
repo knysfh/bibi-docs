@@ -1,13 +1,13 @@
 {
-  "version": "v0.1.0",
+  "version": "v0.2.0",
   "appVersion": "v0.8.8-rc4",
   "sources": {
-    "bibi-chat": "8054b20edde1fccc59303d46eadc6fd6797702e4",
-    "admin-panel": "7aaba214e55f278630edab71104e2e9c9d436271",
-    "audio-service": "4cee2ccf44546760aaab4603a78e03b8503d4253",
-    "rag-api": "7322a29dbafa191d1a17bee99888abfe01f88a7b",
-    "codesandbox-client": "6082498e45d92b1a135398b3fa7d9b2678fa953b",
-    "static-browser-server": "4677024b72b5c74e61b34e883bd08f97f426123c"
+    "bibi-chat": "313da9f91dac837d8d251ec5e35df43b45d1bcb3",
+    "admin-panel": "f81ab1b7b5abe7443f7221b8874798d68302f2f4",
+    "audio-service": "86499f931ebdeb79da699f419e79f955a029df44",
+    "rag-api": "48222928394095e1c1f00d681ea189aaff6ff6f5",
+    "codesandbox-client": "b1183bcc61358e26c50c84ea7c993f2cab06d07d",
+    "static-browser-server": "e72a4cdc9b95c444a4781f6d95450cc42a8f0dd8"
   },
   "upstreamDocs": "8ecc9579494af413af8dd376a8c37c580af6ff53",
   "status": "development"

@@ -114,7 +114,11 @@
         "link": "/integrations/images"
       },
       {
-        "text": "网页助手、浏览器扩展与 JS SDK",
+        "text": "浏览器助手",
+        "link": "/integrations/browser"
+      },
+      {
+        "text": "使用 JS SDK 嵌入助手",
         "link": "/integrations/page-assistant"
       },
       {
@@ -145,6 +149,10 @@
       {
         "text": "运行配置与业务连接",
         "link": "/admin/runtime"
+      },
+      {
+        "text": "业务系统接入",
+        "link": "/admin/business"
       },
       {
         "text": "资源权限与协作授权",

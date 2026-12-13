@@ -25,9 +25,9 @@ features:
     details: 配置工具、技能、协作团队、版本与定时任务。
     link: /agents/create
   - title: 应用与集成
-    details: 会议语音、网页助手、浏览器扩展、JS SDK 与 API。
+    details: 会议语音、浏览器助手、JS SDK 与 API。
     link: /integrations/meetings
   - title: 管理员手册
-    details: 企业、成员、模型、功能、资源权限与费用。
+    details: 管理企业与成员、分配权限、接入业务系统和查看费用。
     link: /admin/overview
 ---

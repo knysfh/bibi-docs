@@ -12,4 +12,4 @@ https://github.com/LibreChat-AI/docs/tree/8ecc9579494af413af8dd376a8c37c580af6ff
 | integrations | agents_api, code_interpreter, artifacts |
 | admin | access_control, admin_panel |
 
-The guides are rewritten for the Bibi Chat workflows, terminology and source versions in release.json. Bibi-specific material is based on the product code, its internal engineering documentation and local UI inspection. Screenshots are taken in a disposable demonstration account on Bibi Chat. No upstream hosted assets are required by the website.
+The guides are rewritten for the Bibi Chat workflows, terminology and source versions in release.json. Bibi-specific material is based on the product code, its internal engineering documentation and local UI inspection. Screenshots show the product interface with demonstration accounts or fictional data. No upstream hosted assets are required by the website.

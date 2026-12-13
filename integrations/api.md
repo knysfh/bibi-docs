@@ -12,7 +12,7 @@ Bibi Chat 提供智能体执行 API 和机器身份管理 API，分别用于对�
 | POST | /api/agents/v1/chat/completions |
 | POST | /api/agents/v1/responses |
 
-OpenAI 兼容聊天调用示例（在自己的授权业务后端调用）：
+以下示例从已授权的业务后端发起对话。
 
 ```bash
 curl https://chat.example.com/api/agents/v1/chat/completions   -H "Authorization: Bearer $BIBI_AGENT_TOKEN"   -H "Content-Type: application/json"   -d '{"model":"agent_id_here","messages":[{"role":"user","content":"整理本周工作"}],"stream":false}'

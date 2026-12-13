@@ -31,6 +31,7 @@ test('all guide pages have unique navigation entries and headings', async () => 
 
 test('all article links and image assets are local and exist', async () => {
   const paths = [...links, '/release']
+  const unusedImages = new Set(await readdir(join(root, 'public/images')))
   for (const link of paths) {
     const content = await read(link.slice(1) + '.md')
     // Strip fenced code examples, including the example API URLs.
@@ -38,10 +39,12 @@ test('all article links and image assets are local and exist', async () => {
     for (const [, target] of prose.matchAll(/\]\(([^)]+)\)/g)) {
       assert.ok(target.startsWith('/'), `${link}: ${target}`)
       const path = target.split('#')[0]
+      if (path.startsWith('/images/')) unusedImages.delete(path.slice('/images/'.length))
       if (generated.has(path) || links.has(path) || paths.includes(path)) continue
       assert.ok((await stat(join(root, 'public', path))).isFile(), target)
     }
   }
+  assert.deepEqual([...unusedImages], [], 'Remove unreferenced screenshots from public/images')
 })
 
 test('release identifies the product and pinned upstream revisions', async () => {
@@ -57,4 +60,13 @@ test('release identifies the product and pinned upstream revisions', async () =>
   const api = JSON.parse(await read('public/reference/agents.openapi.json'))
   assert.ok(api.openapi)
   assert.ok(api.paths['/agents'])
+})
+
+test('the guide advertises the exact published browser package and its checksum', async () => {
+  const { createHash } = await import('node:crypto')
+  const guide = await read('integrations/browser.md')
+  const [, version, path] = guide.match(/下载 Bibi Browser ([\d.]+)（ZIP）\]\((\/downloads\/[^)]+)\)/)
+  assert.equal(path, `/downloads/bibi-browser-extension-${version}.zip`)
+  const file = await readFile(join(root, 'public', path))
+  assert.ok(guide.includes(createHash('sha256').update(file).digest('hex')))
 })

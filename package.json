@@ -6,6 +6,7 @@
     "dev": "node scripts/export.mjs && vitepress dev",
     "build": "node scripts/build.mjs",
     "preview": "vitepress preview",
+    "sync:browser": "node scripts/sync-browser.mjs",
     "test": "node --test scripts/docs.test.mjs"
   },
   "devDependencies": {
