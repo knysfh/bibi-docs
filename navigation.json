@@ -73,7 +73,7 @@
         "link": "/agents/create"
       },
       {
-        "text": "工具、参数与进阶设置",
+        "text": "工具与运行参数",
         "link": "/agents/tools"
       },
       {
@@ -85,7 +85,7 @@
         "link": "/agents/mcp"
       },
       {
-        "text": "协作团队、交接与链",
+        "text": "团队协作",
         "link": "/agents/collaboration"
       },
       {

@@ -22,7 +22,7 @@ features:
     details: 上传资料、检索文档、核对引用和交付文件。
     link: /knowledge/overview
   - title: 智能体
-    details: 配置工具、技能、协作团队、版本与定时任务。
+    details: 配置工具、技能、团队协作、版本与定时任务。
     link: /agents/create
   - title: 应用与集成
     details: 会议语音、浏览器助手、JS SDK 与 API。
